@@ -1,86 +1,130 @@
-# SQL Data Analytics Projects
+SQL Data Analytics Projects
 
-A collection of SQL projects focused on data cleaning, data exploration, and analytical problem-solving using SQL Server.
+A collection of hands-on SQL projects demonstrating data cleaning, exploratory data analysis, customer analytics, and business problem-solving using SQL Server and PostgreSQL.
 
-## 📂 Projects
+📂 Projects
 
-### 🏠 Data Cleaning – Nashville Housing
+🏠 1. Data Cleaning – Nashville Housing
 
-A practical data cleaning project using SQL Server to transform and standardize Nashville housing data.
+A practical data cleaning project using SQL Server to transform, standardize, and prepare Nashville housing data for analysis.
 
-*Key skills demonstrated:*
-- Data Cleaning
-- Handling Missing Values
-- Self Joins
-- String Manipulation
-- Data Type Conversion
-- CASE Statements
-- Duplicate Identification & Removal
+Key Skills Demonstrated:
 
-👉 [View Data Cleaning Project](./Data%20Cleaning%20Project)
+* Data Cleaning and Standardization
+* Handling Missing Values
+* Self Joins
+* String Manipulation
+* Data Type Conversion
+* CASE Statements
+* Duplicate Identification and Removal
 
----
+👉 View Data Cleaning Project
 
-### 🦠 COVID-19 Data Exploration
+⸻
 
-An exploratory SQL project analyzing COVID-19 cases, deaths, population, and vaccination data to derive meaningful metrics and trends.
+🦠 2. COVID-19 Data Exploration
 
-*Key skills demonstrated:*
-- Joins
-- Aggregate Functions
-- CTEs
-- Temporary Tables
-- Window Functions
-- Data Type Conversion
-- Views
-- Rolling Calculations
+An exploratory SQL project analyzing COVID-19 cases, deaths, population, and vaccination data to identify meaningful trends and derive analytical insights.
 
-👉 [View Data Exploration Project](./Data%20Exploration%20Project)
+Key Skills Demonstrated:
 
----
+* Joins
+* Aggregate Functions
+* CTEs
+* Temporary Tables
+* Window Functions
+* Data Type Conversion
+* Views
+* Rolling Calculations
 
-📊 Customer Churn Analysis – Meridian
+👉 View Data Exploration Project
 
-📌 Project Overview
+⸻
 
-This project focuses on analyzing customer churn for Meridian using PostgreSQL to identify churn patterns, high-risk customer segments, and key factors associated with customer attrition.
+📊 3. Customer Churn Analysis – Meridian
 
-The analysis uses a customer-level dataset containing demographic, financial, engagement, transaction, and customer service information.
+An end-to-end customer churn analysis project using PostgreSQL to identify churn patterns, understand customer behavior, and uncover high-risk customer segments.
 
-🔎 Churn Analysis Tasks
+The analysis uses a customer-level dataset containing demographic, financial, transactional, engagement, and customer service information.
 
-Calculated the overall customer churn rate
-Analyzed churn across different age groups
-Analyzed churn across income segments
-Compared churn rates across card types
-Evaluated the relationship between payment delays and churn
-Analyzed churn based on support satisfaction
-Examined churn risk scores and churn probability
-Identified high-risk customer segments
-Compared segment-level churn rates against the overall portfolio baseline
-Analyzed customer engagement and financial indicators associated with churn
+Key Analysis Areas:
 
----
+* Overall Customer Churn Rate
+* Churn Across Age Groups and Income Segments
+* Churn by Card Type
+* Payment Delays and Customer Attrition
+* Support Satisfaction Analysis
+* Churn Risk Scores and Churn Probability
+* Identification of High-Risk Customer Segments
+* Segment-Level Comparison Against Portfolio Baseline
+* Customer Engagement and Financial Indicators
 
-## 🛠️ SQL Skills
+👉 View Churn Analysis Project
 
-- SQL Server
-- Data Cleaning
-- Data Exploration
-- Data Transformation
-- Joins
-- CTEs
-- Window Functions
-- Aggregate Functions
-- Temporary Tables
-- Views
-- Analytical Calculations
+⸻
 
-## 🎯 Purpose
+🎯 4. Zentro – Recruitment Funnel Analysis
 
-These projects demonstrate my ability to use SQL to clean and transform raw data, explore datasets, perform analytical calculations, and extract meaningful insights.
+An end-to-end recruitment funnel analysis project using PostgreSQL to investigate hiring bottlenecks, identify candidate drop-offs, and understand factors affecting recruitment efficiency.
 
-## 👨‍💻 About
+The project investigates why recruitment requisitions were remaining open beyond the internal 45-day target and identifies the stages and recruitment segments contributing to candidate leakage.
 
-*Meet Choudhary*  
-Data Analyst with hands-on experience in SQL, Power BI, Excel, and Python.
+Key Analysis Areas:
+
+* Recruitment Funnel Analysis
+* Stage-Wise Conversion and Drop-off Rates
+* Median Requisition Time-to-Fill
+* Recruiter-Level Performance Analysis
+* Department, Location, and Role-Level Analysis
+* Multi-Dimensional Recruitment Analysis
+* Offer-to-Joining Drop-off Investigation
+* Recruiter Workload and Volume Analysis
+* Guwahati and Surat Deep-Dive Investigations
+* Business Recommendations and Actionable Insights
+
+Key Finding:
+
+Offer-to-Joining emerged as the biggest leakage point, with a 24.46% drop-off rate compared with the overall average stage drop-off rate of 11.24%.
+
+👉 View Zentro Recruitment Funnel Analysis
+
+⸻
+
+🛠️ Technical Skills
+
+Databases & Querying
+
+* SQL Server
+* PostgreSQL
+
+SQL Concepts
+
+* Data Cleaning and Transformation
+* Joins and Subqueries
+* CTEs
+* Window Functions
+* Aggregate Functions
+* Temporary Tables
+* Views
+* Conditional Aggregations
+* Analytical Calculations
+* Multi-Dimensional Analysis
+
+🎯 Portfolio Objective
+
+These projects demonstrate my ability to work with structured datasets, write analytical SQL queries, investigate business problems, identify meaningful patterns, and translate data into actionable insights.
+
+My focus is on combining technical SQL skills with business understanding and analytical problem-solving.
+
+👨‍💻 About Me
+
+Meet Choudhary
+Aspiring Data Analyst | SQL | Power BI | Excel | Python
+
+I enjoy working with data, solving business problems, and turning complex datasets into meaningful insights.
+
+LinkedIn
+
+⸻
+
+Thank you for visiting my SQL Data Analytics Projects repository!
